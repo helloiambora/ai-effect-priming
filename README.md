@@ -2,7 +2,7 @@
 
 An exploratory analysis of a small priming experiment, done in Python (pandas, SciPy, statsmodels).
 
-I am a fourth-year psychology student and I am currently teaching myself data analysis in Python. This repository is one of the first things I have done with it: I took an experiment I helped design and run, and redid the analysis with code to see if they hold up.
+I am a fourth-year psychology student and I am currently teaching myself data analysis in Python. This repository is one of the first things I have done with it: I took an experiment I led, designed and run, and redid the analysis with code to see if they hold up.
 
 **Short version:** the group that saw AI logos gave about twice as many wrong answers as the other groups. That sounds like a finding. After checking it properly I do not think I can call it one, and the notebooks show why.
 
